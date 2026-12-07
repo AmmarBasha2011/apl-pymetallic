@@ -1,0 +1,20 @@
+{
+  "name": "pymetallic",
+  "package": "pymetallic",
+  "version": "1.0.0",
+  "title": "مكتبة pymetallic — مكتبة pymetallic للغة APL للغة APL",
+  "description": "مكتبة pymetallic للغة APL. كلمات عربية للغة APL تلف حزمة pymetallic.",
+  "entry": "pymetallic_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pymetallic"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pymetallic"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pymetallic"
+}
