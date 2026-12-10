@@ -3,7 +3,7 @@
  "package": "pymetallic",
  "version": "1.0.0",
  "title": "مكتبة pymetallic للغة APL",
- "description": "مكتبة pymetallic للغة APL. كلمات عربية للغة APL تلف حزمة pymetallic.",
+ "description": "استخدام كروت Metal من Apple بأسماء عربية: الأجهزة والنوى والبرامج.",
  "entry": "pymetallic_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
